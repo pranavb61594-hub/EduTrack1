@@ -1,0 +1,1137 @@
+2026.05.05 13:04:27 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main' for client Antigravity 1.107.0.
+2026.05.05 13:04:27 INFO  Memory monitor started
+2026.05.05 13:04:27 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.05.05 13:04:30 INFO  restarted 0 presentation compilers
+2026.05.05 13:04:31 INFO  running 'C:\Program Files\Eclipse Adoptium\jdk-21.0.10.7-hotspot\bin\java.exe -Dfile.encoding=UTF-8 -Dmaven.multiModuleProjectDirectory=C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend -Dmaven.home=C:\Users\prana\AppData\Local\Temp\metals11013760614683582818 -cp C:\Users\prana\AppData\Local\Temp\metals11013760614683582818\maven-wrapper.jar org.apache.maven.wrapper.MavenWrapperMain generate-sources ch.epfl.scala:bloop-maven-plugin:2.0.3:bloopInstall -DdownloadSources=true'
+2026.05.05 13:04:33 INFO  [INFO] Scanning for projects...
+2026.05.05 13:04:33 INFO  [INFO] 
+2026.05.05 13:04:33 INFO  [INFO] -------------------< com.edutrack:edutrack-backend >--------------------
+2026.05.05 13:04:33 INFO  [INFO] Building EduTrack Backend 1.0.0
+2026.05.05 13:04:33 INFO  [INFO]   from pom.xml
+2026.05.05 13:04:33 INFO  [INFO] --------------------------------[ jar ]---------------------------------
+2026.05.05 13:04:35 INFO  [INFO] 
+2026.05.05 13:04:35 INFO  [INFO] --- bloop:2.0.3:bloopInstall (default-cli) @ edutrack-backend ---
+2026.05.05 13:04:36 INFO  [ERROR] org.scala-lang:scala([0-9]?)-library is missing from project dependencies
+2026.05.05 13:04:36 INFO  [ERROR] org.scala-lang:scala([0-9]?)-library is missing from project dependencies
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.apache.tomcat.embed:tomcat-embed-websocket:jar:10.1.19:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.apache.tomcat.embed:tomcat-embed-websocket:jar:10.1.19:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.apache.tomcat.embed:tomcat-embed-websocket:jar:10.1.19:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.apache.tomcat.embed:tomcat-embed-websocket:jar:10.1.19:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.fasterxml.jackson.core:jackson-core:jar:2.15.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.fasterxml.jackson.core:jackson-core:jar:2.15.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.fasterxml.jackson.core:jackson-core:jar:2.15.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.fasterxml.jackson.core:jackson-core:jar:2.15.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.sun.istack:istack-commons-runtime:jar:4.1.2:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.sun.istack:istack-commons-runtime:jar:4.1.2:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.sun.istack:istack-commons-runtime:jar:4.1.2:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.sun.istack:istack-commons-runtime:jar:4.1.2:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-test:jar:6.1.4:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-test:jar:6.1.4:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-test:jar:6.1.4:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-test:jar:6.1.4:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.security:spring-security-crypto:jar:6.2.2:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.security:spring-security-crypto:jar:6.2.2:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.security:spring-security-crypto:jar:6.2.2:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.security:spring-security-crypto:jar:6.2.2:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.15.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.15.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.15.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.15.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-tomcat:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-tomcat:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-tomcat:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-tomcat:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-test:jar:3.2.3:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-test:jar:3.2.3:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-test:jar:3.2.3:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-test:jar:3.2.3:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.apache.logging.log4j:log4j-to-slf4j:jar:2.21.1:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.apache.logging.log4j:log4j-to-slf4j:jar:2.21.1:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.apache.logging.log4j:log4j-to-slf4j:jar:2.21.1:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.apache.logging.log4j:log4j-to-slf4j:jar:2.21.1:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.fasterxml.jackson.core:jackson-annotations:jar:2.15.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.fasterxml.jackson.core:jackson-annotations:jar:2.15.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.fasterxml.jackson.core:jackson-annotations:jar:2.15.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.fasterxml.jackson.core:jackson-annotations:jar:2.15.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: jakarta.xml.bind:jakarta.xml.bind-api:jar:4.0.1:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: jakarta.xml.bind:jakarta.xml.bind-api:jar:4.0.1:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: jakarta.xml.bind:jakarta.xml.bind-api:jar:4.0.1:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: jakarta.xml.bind:jakarta.xml.bind-api:jar:4.0.1:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-context:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-context:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-context:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-context:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.data:spring-data-jpa:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.data:spring-data-jpa:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.data:spring-data-jpa:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.data:spring-data-jpa:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.mysql:mysql-connector-j:jar:8.3.0:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.mysql:mysql-connector-j:jar:8.3.0:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.mysql:mysql-connector-j:jar:8.3.0:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.mysql:mysql-connector-j:jar:8.3.0:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-context-support:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-context-support:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-context-support:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-context-support:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-aop:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-aop:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-aop:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-aop:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.glassfish.jaxb:jaxb-runtime:jar:4.0.4:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.glassfish.jaxb:jaxb-runtime:jar:4.0.4:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.glassfish.jaxb:jaxb-runtime:jar:4.0.4:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.glassfish.jaxb:jaxb-runtime:jar:4.0.4:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.opentest4j:opentest4j:jar:1.3.0:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.opentest4j:opentest4j:jar:1.3.0:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.opentest4j:opentest4j:jar:1.3.0:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.opentest4j:opentest4j:jar:1.3.0:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-mail:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-mail:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-mail:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-mail:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.xmlunit:xmlunit-core:jar:2.9.1:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.xmlunit:xmlunit-core:jar:2.9.1:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.xmlunit:xmlunit-core:jar:2.9.1:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.xmlunit:xmlunit-core:jar:2.9.1:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.eclipse.angus:jakarta.mail:jar:2.0.2:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.eclipse.angus:jakarta.mail:jar:2.0.2:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.eclipse.angus:jakarta.mail:jar:2.0.2:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.eclipse.angus:jakarta.mail:jar:2.0.2:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.junit.platform:junit-platform-commons:jar:1.10.2:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.junit.platform:junit-platform-commons:jar:1.10.2:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.junit.platform:junit-platform-commons:jar:1.10.2:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.junit.platform:junit-platform-commons:jar:1.10.2:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: jakarta.transaction:jakarta.transaction-api:jar:2.0.1:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: jakarta.transaction:jakarta.transaction-api:jar:2.0.1:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: jakarta.transaction:jakarta.transaction-api:jar:2.0.1:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: jakarta.transaction:jakarta.transaction-api:jar:2.0.1:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.fasterxml:classmate:jar:1.6.0:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.fasterxml:classmate:jar:1.6.0:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.fasterxml:classmate:jar:1.6.0:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.fasterxml:classmate:jar:1.6.0:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.zaxxer:HikariCP:jar:5.0.1:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.zaxxer:HikariCP:jar:5.0.1:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.zaxxer:HikariCP:jar:5.0.1:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.zaxxer:HikariCP:jar:5.0.1:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.yaml:snakeyaml:jar:2.2:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.yaml:snakeyaml:jar:2.2:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.yaml:snakeyaml:jar:2.2:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.yaml:snakeyaml:jar:2.2:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.mockito:mockito-core:jar:5.7.0:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.mockito:mockito-core:jar:5.7.0:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.mockito:mockito-core:jar:5.7.0:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.mockito:mockito-core:jar:5.7.0:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: net.minidev:json-smart:jar:2.5.0:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: net.minidev:json-smart:jar:2.5.0:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: net.minidev:json-smart:jar:2.5.0:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: net.minidev:json-smart:jar:2.5.0:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.mockito:mockito-junit-jupiter:jar:5.7.0:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.mockito:mockito-junit-jupiter:jar:5.7.0:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.mockito:mockito-junit-jupiter:jar:5.7.0:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.mockito:mockito-junit-jupiter:jar:5.7.0:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.jboss.logging:jboss-logging:jar:3.5.3.Final:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.jboss.logging:jboss-logging:jar:3.5.3.Final:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.jboss.logging:jboss-logging:jar:3.5.3.Final:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.jboss.logging:jboss-logging:jar:3.5.3.Final:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-test-autoconfigure:jar:3.2.3:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-test-autoconfigure:jar:3.2.3:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-test-autoconfigure:jar:3.2.3:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-test-autoconfigure:jar:3.2.3:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: io.micrometer:micrometer-commons:jar:1.12.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: io.micrometer:micrometer-commons:jar:1.12.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: io.micrometer:micrometer-commons:jar:1.12.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: io.micrometer:micrometer-commons:jar:1.12.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: net.minidev:accessors-smart:jar:2.5.0:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: net.minidev:accessors-smart:jar:2.5.0:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: net.minidev:accessors-smart:jar:2.5.0:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: net.minidev:accessors-smart:jar:2.5.0:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: jakarta.activation:jakarta.activation-api:jar:2.1.2:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: jakarta.activation:jakarta.activation-api:jar:2.1.2:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: jakarta.activation:jakarta.activation-api:jar:2.1.2:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: jakarta.activation:jakarta.activation-api:jar:2.1.2:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.assertj:assertj-core:jar:3.24.2:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.assertj:assertj-core:jar:3.24.2:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.assertj:assertj-core:jar:3.24.2:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.assertj:assertj-core:jar:3.24.2:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.slf4j:slf4j-api:jar:2.0.12:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.slf4j:slf4j-api:jar:2.0.12:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.slf4j:slf4j-api:jar:2.0.12:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.slf4j:slf4j-api:jar:2.0.12:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-security:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-security:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-security:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-security:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.15.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.15.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.15.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.15.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: net.bytebuddy:byte-buddy-agent:jar:1.14.12:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: net.bytebuddy:byte-buddy-agent:jar:1.14.12:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: net.bytebuddy:byte-buddy-agent:jar:1.14.12:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: net.bytebuddy:byte-buddy-agent:jar:1.14.12:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.glassfish.jaxb:jaxb-core:jar:4.0.4:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.glassfish.jaxb:jaxb-core:jar:4.0.4:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.glassfish.jaxb:jaxb-core:jar:4.0.4:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.glassfish.jaxb:jaxb-core:jar:4.0.4:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-core:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-core:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-core:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-core:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.hamcrest:hamcrest:jar:2.2:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.hamcrest:hamcrest:jar:2.2:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.hamcrest:hamcrest:jar:2.2:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.hamcrest:hamcrest:jar:2.2:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-data-jpa:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-data-jpa:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-data-jpa:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-data-jpa:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-orm:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-orm:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-orm:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-orm:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.skyscreamer:jsonassert:jar:1.5.1:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.skyscreamer:jsonassert:jar:1.5.1:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.skyscreamer:jsonassert:jar:1.5.1:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.skyscreamer:jsonassert:jar:1.5.1:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-beans:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-beans:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-beans:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-beans:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.awaitility:awaitility:jar:4.2.0:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.awaitility:awaitility:jar:4.2.0:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.awaitility:awaitility:jar:4.2.0:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.awaitility:awaitility:jar:4.2.0:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.apache.logging.log4j:log4j-api:jar:2.21.1:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.apache.logging.log4j:log4j-api:jar:2.21.1:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.apache.logging.log4j:log4j-api:jar:2.21.1:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.apache.logging.log4j:log4j-api:jar:2.21.1:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.junit.jupiter:junit-jupiter-engine:jar:5.10.2:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.junit.jupiter:junit-jupiter-engine:jar:5.10.2:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.junit.jupiter:junit-jupiter-engine:jar:5.10.2:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.junit.jupiter:junit-jupiter-engine:jar:5.10.2:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.security:spring-security-web:jar:6.2.2:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.security:spring-security-web:jar:6.2.2:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.security:spring-security-web:jar:6.2.2:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.security:spring-security-web:jar:6.2.2:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-aop:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-aop:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-aop:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-aop:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.hibernate.validator:hibernate-validator:jar:8.0.1.Final:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.hibernate.validator:hibernate-validator:jar:8.0.1.Final:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.hibernate.validator:hibernate-validator:jar:8.0.1.Final:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.hibernate.validator:hibernate-validator:jar:8.0.1.Final:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-autoconfigure:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-autoconfigure:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-autoconfigure:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-autoconfigure:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-jcl:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-jcl:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-jcl:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-jcl:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: net.bytebuddy:byte-buddy:jar:1.14.12:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: net.bytebuddy:byte-buddy:jar:1.14.12:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: net.bytebuddy:byte-buddy:jar:1.14.12:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: net.bytebuddy:byte-buddy:jar:1.14.12:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.security:spring-security-config:jar:6.2.2:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.security:spring-security-config:jar:6.2.2:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.security:spring-security-config:jar:6.2.2:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.security:spring-security-config:jar:6.2.2:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.objenesis:objenesis:jar:3.3:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.objenesis:objenesis:jar:3.3:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.objenesis:objenesis:jar:3.3:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.objenesis:objenesis:jar:3.3:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.glassfish.jaxb:txw2:jar:4.0.4:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.glassfish.jaxb:txw2:jar:4.0.4:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.glassfish.jaxb:txw2:jar:4.0.4:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.glassfish.jaxb:txw2:jar:4.0.4:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.hibernate.common:hibernate-commons-annotations:jar:6.0.6.Final:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.hibernate.common:hibernate-commons-annotations:jar:6.0.6.Final:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.hibernate.common:hibernate-commons-annotations:jar:6.0.6.Final:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.hibernate.common:hibernate-commons-annotations:jar:6.0.6.Final:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.antlr:antlr4-runtime:jar:4.13.0:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.antlr:antlr4-runtime:jar:4.13.0:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.antlr:antlr4-runtime:jar:4.13.0:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.antlr:antlr4-runtime:jar:4.13.0:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-expression:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-expression:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-expression:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-expression:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.junit.platform:junit-platform-engine:jar:1.10.2:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.junit.platform:junit-platform-engine:jar:1.10.2:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.junit.platform:junit-platform-engine:jar:1.10.2:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.junit.platform:junit-platform-engine:jar:1.10.2:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.ow2.asm:asm:jar:9.3:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.ow2.asm:asm:jar:9.3:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.ow2.asm:asm:jar:9.3:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.ow2.asm:asm:jar:9.3:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.apache.tomcat.embed:tomcat-embed-el:jar:10.1.19:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.apache.tomcat.embed:tomcat-embed-el:jar:10.1.19:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.apache.tomcat.embed:tomcat-embed-el:jar:10.1.19:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.apache.tomcat.embed:tomcat-embed-el:jar:10.1.19:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.projectlombok:lombok:jar:1.18.36:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.projectlombok:lombok:jar:1.18.36:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.projectlombok:lombok:jar:1.18.36:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.projectlombok:lombok:jar:1.18.36:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.slf4j:jul-to-slf4j:jar:2.0.12:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.slf4j:jul-to-slf4j:jar:2.0.12:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.slf4j:jul-to-slf4j:jar:2.0.12:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.slf4j:jul-to-slf4j:jar:2.0.12:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-aspects:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-aspects:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-aspects:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-aspects:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-jdbc:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-jdbc:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-jdbc:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-jdbc:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.fasterxml.jackson.core:jackson-databind:jar:2.15.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.fasterxml.jackson.core:jackson-databind:jar:2.15.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.fasterxml.jackson.core:jackson-databind:jar:2.15.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.fasterxml.jackson.core:jackson-databind:jar:2.15.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.security:spring-security-core:jar:6.2.2:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.security:spring-security-core:jar:6.2.2:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.security:spring-security-core:jar:6.2.2:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.security:spring-security-core:jar:6.2.2:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: ch.qos.logback:logback-classic:jar:1.4.14:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: ch.qos.logback:logback-classic:jar:1.4.14:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: ch.qos.logback:logback-classic:jar:1.4.14:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: ch.qos.logback:logback-classic:jar:1.4.14:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.junit.jupiter:junit-jupiter:jar:5.10.2:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.junit.jupiter:junit-jupiter:jar:5.10.2:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.junit.jupiter:junit-jupiter:jar:5.10.2:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.junit.jupiter:junit-jupiter:jar:5.10.2:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-jdbc:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-jdbc:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-jdbc:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-jdbc:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-logging:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-logging:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-logging:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-logging:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.data:spring-data-commons:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.data:spring-data-commons:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.data:spring-data-commons:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.data:spring-data-commons:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.eclipse.angus:angus-activation:jar:2.0.1:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.eclipse.angus:angus-activation:jar:2.0.1:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.eclipse.angus:angus-activation:jar:2.0.1:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.eclipse.angus:angus-activation:jar:2.0.1:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.15.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.15.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.15.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.15.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: jakarta.validation:jakarta.validation-api:jar:3.0.2:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: jakarta.validation:jakarta.validation-api:jar:3.0.2:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: jakarta.validation:jakarta.validation-api:jar:3.0.2:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: jakarta.validation:jakarta.validation-api:jar:3.0.2:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.h2database:h2:jar:2.2.224:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.h2database:h2:jar:2.2.224:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.h2database:h2:jar:2.2.224:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.h2database:h2:jar:2.2.224:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-web:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-web:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-web:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-web:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-tx:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-tx:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-tx:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-tx:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.apache.tomcat.embed:tomcat-embed-core:jar:10.1.19:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.apache.tomcat.embed:tomcat-embed-core:jar:10.1.19:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.apache.tomcat.embed:tomcat-embed-core:jar:10.1.19:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.apache.tomcat.embed:tomcat-embed-core:jar:10.1.19:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: jakarta.annotation:jakarta.annotation-api:jar:2.1.1:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: jakarta.annotation:jakarta.annotation-api:jar:2.1.1:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: jakarta.annotation:jakarta.annotation-api:jar:2.1.1:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: jakarta.annotation:jakarta.annotation-api:jar:2.1.1:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: jakarta.inject:jakarta.inject-api:jar:2.0.1:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: jakarta.inject:jakarta.inject-api:jar:2.0.1:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: jakarta.inject:jakarta.inject-api:jar:2.0.1:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: jakarta.inject:jakarta.inject-api:jar:2.0.1:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.junit.jupiter:junit-jupiter-api:jar:5.10.2:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.junit.jupiter:junit-jupiter-api:jar:5.10.2:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.junit.jupiter:junit-jupiter-api:jar:5.10.2:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.junit.jupiter:junit-jupiter-api:jar:5.10.2:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-validation:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-validation:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-validation:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-validation:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: ch.qos.logback:logback-core:jar:1.4.14:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: ch.qos.logback:logback-core:jar:1.4.14:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: ch.qos.logback:logback-core:jar:1.4.14:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: ch.qos.logback:logback-core:jar:1.4.14:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: io.smallrye:jandex:jar:3.1.2:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: io.smallrye:jandex:jar:3.1.2:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: io.smallrye:jandex:jar:3.1.2:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: io.smallrye:jandex:jar:3.1.2:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: io.micrometer:micrometer-observation:jar:1.12.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: io.micrometer:micrometer-observation:jar:1.12.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: io.micrometer:micrometer-observation:jar:1.12.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: io.micrometer:micrometer-observation:jar:1.12.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.junit.jupiter:junit-jupiter-params:jar:5.10.2:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.junit.jupiter:junit-jupiter-params:jar:5.10.2:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.junit.jupiter:junit-jupiter-params:jar:5.10.2:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.junit.jupiter:junit-jupiter-params:jar:5.10.2:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.jayway.jsonpath:json-path:jar:2.9.0:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.jayway.jsonpath:json-path:jar:2.9.0:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.jayway.jsonpath:json-path:jar:2.9.0:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.jayway.jsonpath:json-path:jar:2.9.0:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.apiguardian:apiguardian-api:jar:1.1.2:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.apiguardian:apiguardian-api:jar:1.1.2:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.apiguardian:apiguardian-api:jar:1.1.2:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.apiguardian:apiguardian-api:jar:1.1.2:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.aspectj:aspectjweaver:jar:1.9.21:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.aspectj:aspectjweaver:jar:1.9.21:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.aspectj:aspectjweaver:jar:1.9.21:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.aspectj:aspectjweaver:jar:1.9.21:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-json:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-json:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-json:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-json:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-web:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-web:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-web:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-web:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.hibernate.orm:hibernate-core:jar:6.4.4.Final:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.hibernate.orm:hibernate-core:jar:6.4.4.Final:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.hibernate.orm:hibernate-core:jar:6.4.4.Final:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.hibernate.orm:hibernate-core:jar:6.4.4.Final:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-test:jar:3.2.3:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-test:jar:3.2.3:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-test:jar:3.2.3:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-test:jar:3.2.3:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-webmvc:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-webmvc:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-webmvc:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-webmvc:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Generated .bloop\edutrack-backend.json
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.apache.tomcat.embed:tomcat-embed-websocket:jar:10.1.19:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.apache.tomcat.embed:tomcat-embed-websocket:jar:10.1.19:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.apache.tomcat.embed:tomcat-embed-websocket:jar:10.1.19:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.apache.tomcat.embed:tomcat-embed-websocket:jar:10.1.19:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.fasterxml.jackson.core:jackson-core:jar:2.15.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.fasterxml.jackson.core:jackson-core:jar:2.15.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.fasterxml.jackson.core:jackson-core:jar:2.15.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.fasterxml.jackson.core:jackson-core:jar:2.15.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.sun.istack:istack-commons-runtime:jar:4.1.2:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.sun.istack:istack-commons-runtime:jar:4.1.2:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.sun.istack:istack-commons-runtime:jar:4.1.2:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.sun.istack:istack-commons-runtime:jar:4.1.2:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-test:jar:6.1.4:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-test:jar:6.1.4:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-test:jar:6.1.4:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-test:jar:6.1.4:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.security:spring-security-crypto:jar:6.2.2:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.security:spring-security-crypto:jar:6.2.2:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.security:spring-security-crypto:jar:6.2.2:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.security:spring-security-crypto:jar:6.2.2:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.15.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.15.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.15.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.15.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-tomcat:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-tomcat:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-tomcat:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-tomcat:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-test:jar:3.2.3:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-test:jar:3.2.3:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-test:jar:3.2.3:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-test:jar:3.2.3:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.apache.logging.log4j:log4j-to-slf4j:jar:2.21.1:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.apache.logging.log4j:log4j-to-slf4j:jar:2.21.1:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.apache.logging.log4j:log4j-to-slf4j:jar:2.21.1:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.apache.logging.log4j:log4j-to-slf4j:jar:2.21.1:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.fasterxml.jackson.core:jackson-annotations:jar:2.15.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.fasterxml.jackson.core:jackson-annotations:jar:2.15.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.fasterxml.jackson.core:jackson-annotations:jar:2.15.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.fasterxml.jackson.core:jackson-annotations:jar:2.15.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: jakarta.xml.bind:jakarta.xml.bind-api:jar:4.0.1:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: jakarta.xml.bind:jakarta.xml.bind-api:jar:4.0.1:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: jakarta.xml.bind:jakarta.xml.bind-api:jar:4.0.1:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: jakarta.xml.bind:jakarta.xml.bind-api:jar:4.0.1:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-context:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-context:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-context:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-context:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.data:spring-data-jpa:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.data:spring-data-jpa:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.data:spring-data-jpa:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.data:spring-data-jpa:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.mysql:mysql-connector-j:jar:8.3.0:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.mysql:mysql-connector-j:jar:8.3.0:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.mysql:mysql-connector-j:jar:8.3.0:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.mysql:mysql-connector-j:jar:8.3.0:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-context-support:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-context-support:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework:spring-context-support:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework:spring-context-support:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-aop:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-aop:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-aop:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-aop:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.glassfish.jaxb:jaxb-runtime:jar:4.0.4:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.glassfish.jaxb:jaxb-runtime:jar:4.0.4:runtime (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.glassfish.jaxb:jaxb-runtime:jar:4.0.4:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.glassfish.jaxb:jaxb-runtime:jar:4.0.4:runtime (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.opentest4j:opentest4j:jar:1.3.0:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.opentest4j:opentest4j:jar:1.3.0:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.opentest4j:opentest4j:jar:1.3.0:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.opentest4j:opentest4j:jar:1.3.0:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-mail:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-mail:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-mail:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-mail:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.xmlunit:xmlunit-core:jar:2.9.1:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.xmlunit:xmlunit-core:jar:2.9.1:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.xmlunit:xmlunit-core:jar:2.9.1:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.xmlunit:xmlunit-core:jar:2.9.1:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.eclipse.angus:jakarta.mail:jar:2.0.2:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.eclipse.angus:jakarta.mail:jar:2.0.2:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.eclipse.angus:jakarta.mail:jar:2.0.2:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.eclipse.angus:jakarta.mail:jar:2.0.2:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.junit.platform:junit-platform-commons:jar:1.10.2:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.junit.platform:junit-platform-commons:jar:1.10.2:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.junit.platform:junit-platform-commons:jar:1.10.2:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.junit.platform:junit-platform-commons:jar:1.10.2:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: jakarta.transaction:jakarta.transaction-api:jar:2.0.1:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: jakarta.transaction:jakarta.transaction-api:jar:2.0.1:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: jakarta.transaction:jakarta.transaction-api:jar:2.0.1:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: jakarta.transaction:jakarta.transaction-api:jar:2.0.1:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.fasterxml:classmate:jar:1.6.0:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.fasterxml:classmate:jar:1.6.0:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.fasterxml:classmate:jar:1.6.0:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.fasterxml:classmate:jar:1.6.0:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.zaxxer:HikariCP:jar:5.0.1:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.zaxxer:HikariCP:jar:5.0.1:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: com.zaxxer:HikariCP:jar:5.0.1:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: com.zaxxer:HikariCP:jar:5.0.1:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.yaml:snakeyaml:jar:2.2:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.yaml:snakeyaml:jar:2.2:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.yaml:snakeyaml:jar:2.2:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.yaml:snakeyaml:jar:2.2:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.mockito:mockito-core:jar:5.7.0:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.mockito:mockito-core:jar:5.7.0:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.mockito:mockito-core:jar:5.7.0:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.mockito:mockito-core:jar:5.7.0:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: net.minidev:json-smart:jar:2.5.0:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: net.minidev:json-smart:jar:2.5.0:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: net.minidev:json-smart:jar:2.5.0:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: net.minidev:json-smart:jar:2.5.0:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.mockito:mockito-junit-jupiter:jar:5.7.0:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.mockito:mockito-junit-jupiter:jar:5.7.0:test (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.mockito:mockito-junit-jupiter:jar:5.7.0:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.mockito:mockito-junit-jupiter:jar:5.7.0:test (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.jboss.logging:jboss-logging:jar:3.5.3.Final:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.jboss.logging:jboss-logging:jar:3.5.3.Final:compile (sources = false)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.jboss.logging:jboss-logging:jar:3.5.3.Final:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] SUCCESS: org.jboss.logging:jboss-logging:jar:3.5.3.Final:compile (sources = true)
+2026.05.05 13:04:36 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-test-autoconfigure:jar:3.2.3:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-test-autoconfigure:jar:3.2.3:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-test-autoconfigure:jar:3.2.3:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-test-autoconfigure:jar:3.2.3:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: io.micrometer:micrometer-commons:jar:1.12.3:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: io.micrometer:micrometer-commons:jar:1.12.3:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: io.micrometer:micrometer-commons:jar:1.12.3:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: io.micrometer:micrometer-commons:jar:1.12.3:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: net.minidev:accessors-smart:jar:2.5.0:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: net.minidev:accessors-smart:jar:2.5.0:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: net.minidev:accessors-smart:jar:2.5.0:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: net.minidev:accessors-smart:jar:2.5.0:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: jakarta.activation:jakarta.activation-api:jar:2.1.2:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: jakarta.activation:jakarta.activation-api:jar:2.1.2:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: jakarta.activation:jakarta.activation-api:jar:2.1.2:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: jakarta.activation:jakarta.activation-api:jar:2.1.2:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.assertj:assertj-core:jar:3.24.2:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.assertj:assertj-core:jar:3.24.2:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.assertj:assertj-core:jar:3.24.2:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.assertj:assertj-core:jar:3.24.2:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.slf4j:slf4j-api:jar:2.0.12:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.slf4j:slf4j-api:jar:2.0.12:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.slf4j:slf4j-api:jar:2.0.12:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.slf4j:slf4j-api:jar:2.0.12:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-security:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-security:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-security:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-security:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.15.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.15.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.15.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.15.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: net.bytebuddy:byte-buddy-agent:jar:1.14.12:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: net.bytebuddy:byte-buddy-agent:jar:1.14.12:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: net.bytebuddy:byte-buddy-agent:jar:1.14.12:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: net.bytebuddy:byte-buddy-agent:jar:1.14.12:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.glassfish.jaxb:jaxb-core:jar:4.0.4:runtime (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.glassfish.jaxb:jaxb-core:jar:4.0.4:runtime (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.glassfish.jaxb:jaxb-core:jar:4.0.4:runtime (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.glassfish.jaxb:jaxb-core:jar:4.0.4:runtime (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework:spring-core:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework:spring-core:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework:spring-core:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework:spring-core:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.hamcrest:hamcrest:jar:2.2:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.hamcrest:hamcrest:jar:2.2:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.hamcrest:hamcrest:jar:2.2:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.hamcrest:hamcrest:jar:2.2:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-data-jpa:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-data-jpa:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-data-jpa:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-data-jpa:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework:spring-orm:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework:spring-orm:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework:spring-orm:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework:spring-orm:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.skyscreamer:jsonassert:jar:1.5.1:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.skyscreamer:jsonassert:jar:1.5.1:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.skyscreamer:jsonassert:jar:1.5.1:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.skyscreamer:jsonassert:jar:1.5.1:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework:spring-beans:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework:spring-beans:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework:spring-beans:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework:spring-beans:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.awaitility:awaitility:jar:4.2.0:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.awaitility:awaitility:jar:4.2.0:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.awaitility:awaitility:jar:4.2.0:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.awaitility:awaitility:jar:4.2.0:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.apache.logging.log4j:log4j-api:jar:2.21.1:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.apache.logging.log4j:log4j-api:jar:2.21.1:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.apache.logging.log4j:log4j-api:jar:2.21.1:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.apache.logging.log4j:log4j-api:jar:2.21.1:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.junit.jupiter:junit-jupiter-engine:jar:5.10.2:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.junit.jupiter:junit-jupiter-engine:jar:5.10.2:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.junit.jupiter:junit-jupiter-engine:jar:5.10.2:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.junit.jupiter:junit-jupiter-engine:jar:5.10.2:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.security:spring-security-web:jar:6.2.2:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.security:spring-security-web:jar:6.2.2:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.security:spring-security-web:jar:6.2.2:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.security:spring-security-web:jar:6.2.2:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework:spring-aop:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework:spring-aop:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework:spring-aop:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework:spring-aop:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.hibernate.validator:hibernate-validator:jar:8.0.1.Final:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.hibernate.validator:hibernate-validator:jar:8.0.1.Final:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.hibernate.validator:hibernate-validator:jar:8.0.1.Final:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.hibernate.validator:hibernate-validator:jar:8.0.1.Final:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-autoconfigure:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-autoconfigure:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-autoconfigure:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-autoconfigure:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework:spring-jcl:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework:spring-jcl:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework:spring-jcl:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework:spring-jcl:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: net.bytebuddy:byte-buddy:jar:1.14.12:runtime (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: net.bytebuddy:byte-buddy:jar:1.14.12:runtime (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: net.bytebuddy:byte-buddy:jar:1.14.12:runtime (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: net.bytebuddy:byte-buddy:jar:1.14.12:runtime (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.security:spring-security-config:jar:6.2.2:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.security:spring-security-config:jar:6.2.2:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.security:spring-security-config:jar:6.2.2:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.security:spring-security-config:jar:6.2.2:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.objenesis:objenesis:jar:3.3:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.objenesis:objenesis:jar:3.3:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.objenesis:objenesis:jar:3.3:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.objenesis:objenesis:jar:3.3:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.glassfish.jaxb:txw2:jar:4.0.4:runtime (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.glassfish.jaxb:txw2:jar:4.0.4:runtime (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.glassfish.jaxb:txw2:jar:4.0.4:runtime (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.glassfish.jaxb:txw2:jar:4.0.4:runtime (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.hibernate.common:hibernate-commons-annotations:jar:6.0.6.Final:runtime (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.hibernate.common:hibernate-commons-annotations:jar:6.0.6.Final:runtime (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.hibernate.common:hibernate-commons-annotations:jar:6.0.6.Final:runtime (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.hibernate.common:hibernate-commons-annotations:jar:6.0.6.Final:runtime (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.antlr:antlr4-runtime:jar:4.13.0:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.antlr:antlr4-runtime:jar:4.13.0:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.antlr:antlr4-runtime:jar:4.13.0:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.antlr:antlr4-runtime:jar:4.13.0:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework:spring-expression:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework:spring-expression:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework:spring-expression:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework:spring-expression:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.junit.platform:junit-platform-engine:jar:1.10.2:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.junit.platform:junit-platform-engine:jar:1.10.2:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.junit.platform:junit-platform-engine:jar:1.10.2:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.junit.platform:junit-platform-engine:jar:1.10.2:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.ow2.asm:asm:jar:9.3:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.ow2.asm:asm:jar:9.3:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.ow2.asm:asm:jar:9.3:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.ow2.asm:asm:jar:9.3:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.apache.tomcat.embed:tomcat-embed-el:jar:10.1.19:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.apache.tomcat.embed:tomcat-embed-el:jar:10.1.19:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.apache.tomcat.embed:tomcat-embed-el:jar:10.1.19:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.apache.tomcat.embed:tomcat-embed-el:jar:10.1.19:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.projectlombok:lombok:jar:1.18.36:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.projectlombok:lombok:jar:1.18.36:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.projectlombok:lombok:jar:1.18.36:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.projectlombok:lombok:jar:1.18.36:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.slf4j:jul-to-slf4j:jar:2.0.12:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.slf4j:jul-to-slf4j:jar:2.0.12:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.slf4j:jul-to-slf4j:jar:2.0.12:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.slf4j:jul-to-slf4j:jar:2.0.12:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework:spring-aspects:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework:spring-aspects:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework:spring-aspects:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework:spring-aspects:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework:spring-jdbc:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework:spring-jdbc:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework:spring-jdbc:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework:spring-jdbc:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: com.fasterxml.jackson.core:jackson-databind:jar:2.15.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: com.fasterxml.jackson.core:jackson-databind:jar:2.15.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: com.fasterxml.jackson.core:jackson-databind:jar:2.15.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: com.fasterxml.jackson.core:jackson-databind:jar:2.15.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.security:spring-security-core:jar:6.2.2:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.security:spring-security-core:jar:6.2.2:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.security:spring-security-core:jar:6.2.2:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.security:spring-security-core:jar:6.2.2:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: ch.qos.logback:logback-classic:jar:1.4.14:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: ch.qos.logback:logback-classic:jar:1.4.14:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: ch.qos.logback:logback-classic:jar:1.4.14:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: ch.qos.logback:logback-classic:jar:1.4.14:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.junit.jupiter:junit-jupiter:jar:5.10.2:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.junit.jupiter:junit-jupiter:jar:5.10.2:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.junit.jupiter:junit-jupiter:jar:5.10.2:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.junit.jupiter:junit-jupiter:jar:5.10.2:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-jdbc:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-jdbc:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-jdbc:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-jdbc:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-logging:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-logging:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-logging:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-logging:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.data:spring-data-commons:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.data:spring-data-commons:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.data:spring-data-commons:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.data:spring-data-commons:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.eclipse.angus:angus-activation:jar:2.0.1:runtime (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.eclipse.angus:angus-activation:jar:2.0.1:runtime (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.eclipse.angus:angus-activation:jar:2.0.1:runtime (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.eclipse.angus:angus-activation:jar:2.0.1:runtime (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.15.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.15.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.15.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.15.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: jakarta.validation:jakarta.validation-api:jar:3.0.2:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: jakarta.validation:jakarta.validation-api:jar:3.0.2:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: jakarta.validation:jakarta.validation-api:jar:3.0.2:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: jakarta.validation:jakarta.validation-api:jar:3.0.2:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: com.h2database:h2:jar:2.2.224:runtime (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: com.h2database:h2:jar:2.2.224:runtime (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: com.h2database:h2:jar:2.2.224:runtime (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: com.h2database:h2:jar:2.2.224:runtime (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-web:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-web:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-web:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-web:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework:spring-tx:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework:spring-tx:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework:spring-tx:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework:spring-tx:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.apache.tomcat.embed:tomcat-embed-core:jar:10.1.19:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.apache.tomcat.embed:tomcat-embed-core:jar:10.1.19:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.apache.tomcat.embed:tomcat-embed-core:jar:10.1.19:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.apache.tomcat.embed:tomcat-embed-core:jar:10.1.19:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: jakarta.annotation:jakarta.annotation-api:jar:2.1.1:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: jakarta.annotation:jakarta.annotation-api:jar:2.1.1:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: jakarta.annotation:jakarta.annotation-api:jar:2.1.1:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: jakarta.annotation:jakarta.annotation-api:jar:2.1.1:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: jakarta.inject:jakarta.inject-api:jar:2.0.1:runtime (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: jakarta.inject:jakarta.inject-api:jar:2.0.1:runtime (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: jakarta.inject:jakarta.inject-api:jar:2.0.1:runtime (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: jakarta.inject:jakarta.inject-api:jar:2.0.1:runtime (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.junit.jupiter:junit-jupiter-api:jar:5.10.2:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.junit.jupiter:junit-jupiter-api:jar:5.10.2:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.junit.jupiter:junit-jupiter-api:jar:5.10.2:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.junit.jupiter:junit-jupiter-api:jar:5.10.2:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-validation:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-validation:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-validation:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-validation:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: ch.qos.logback:logback-core:jar:1.4.14:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: ch.qos.logback:logback-core:jar:1.4.14:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: ch.qos.logback:logback-core:jar:1.4.14:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: ch.qos.logback:logback-core:jar:1.4.14:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: io.smallrye:jandex:jar:3.1.2:runtime (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: io.smallrye:jandex:jar:3.1.2:runtime (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: io.smallrye:jandex:jar:3.1.2:runtime (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: io.smallrye:jandex:jar:3.1.2:runtime (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: io.micrometer:micrometer-observation:jar:1.12.3:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: io.micrometer:micrometer-observation:jar:1.12.3:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: io.micrometer:micrometer-observation:jar:1.12.3:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: io.micrometer:micrometer-observation:jar:1.12.3:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.junit.jupiter:junit-jupiter-params:jar:5.10.2:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.junit.jupiter:junit-jupiter-params:jar:5.10.2:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.junit.jupiter:junit-jupiter-params:jar:5.10.2:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.junit.jupiter:junit-jupiter-params:jar:5.10.2:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: com.jayway.jsonpath:json-path:jar:2.9.0:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: com.jayway.jsonpath:json-path:jar:2.9.0:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: com.jayway.jsonpath:json-path:jar:2.9.0:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: com.jayway.jsonpath:json-path:jar:2.9.0:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.apiguardian:apiguardian-api:jar:1.1.2:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.apiguardian:apiguardian-api:jar:1.1.2:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.apiguardian:apiguardian-api:jar:1.1.2:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.apiguardian:apiguardian-api:jar:1.1.2:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.aspectj:aspectjweaver:jar:1.9.21:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.aspectj:aspectjweaver:jar:1.9.21:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.aspectj:aspectjweaver:jar:1.9.21:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.aspectj:aspectjweaver:jar:1.9.21:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-json:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-json:jar:3.2.3:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-json:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-json:jar:3.2.3:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework:spring-web:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework:spring-web:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework:spring-web:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework:spring-web:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.hibernate.orm:hibernate-core:jar:6.4.4.Final:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.hibernate.orm:hibernate-core:jar:6.4.4.Final:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.hibernate.orm:hibernate-core:jar:6.4.4.Final:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.hibernate.orm:hibernate-core:jar:6.4.4.Final:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-test:jar:3.2.3:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-test:jar:3.2.3:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework.boot:spring-boot-starter-test:jar:3.2.3:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework.boot:spring-boot-starter-test:jar:3.2.3:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework:spring-webmvc:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework:spring-webmvc:jar:6.1.4:compile (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: org.springframework:spring-webmvc:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: org.springframework:spring-webmvc:jar:6.1.4:compile (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:test (sources = false)
+2026.05.05 13:04:37 INFO  [INFO] Resolving artifact: com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] SUCCESS: com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:test (sources = true)
+2026.05.05 13:04:37 INFO  [INFO] Generated .bloop\edutrack-backend-test.json
+2026.05.05 13:04:37 INFO  [INFO] ------------------------------------------------------------------------
+2026.05.05 13:04:37 INFO  [INFO] BUILD SUCCESS
+2026.05.05 13:04:37 INFO  [INFO] ------------------------------------------------------------------------
+2026.05.05 13:04:37 INFO  [INFO] Total time:  4.355 s
+2026.05.05 13:04:37 INFO  [INFO] Finished at: 2026-05-05T13:04:37+05:30
+2026.05.05 13:04:37 INFO  [INFO] ------------------------------------------------------------------------
+2026.05.05 13:04:37 INFO  time: ran 'mvn bloopInstall' in 6.3s
+2026.05.05 13:04:38 INFO  Attempting to connect to the build server...
+2026.05.05 13:04:38 INFO  No running Bloop server found, starting one.
+2026.05.05 13:04:40 INFO  Starting compilation server
+2026.05.05 13:04:42 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\.metals\bsp.trace.json or C:\Users\prana\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2026.05.05 13:04:42 INFO  time: Connected to build server in 4.67s
+2026.05.05 13:04:42 INFO  Connected to Build server: Bloop v2.0.19
+2026.05.05 13:04:42 INFO  time: Imported build in 0.25s
+2026.05.05 13:04:53 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.05.05 13:05:31 INFO  time: indexed workspace in 48s
+2026.05.05 13:05:32 INFO  compiling edutrack-backend (31 java sources)
+2026.05.05 13:05:39 WARN  Unexpected javac output: Note: Annotation processing is enabled because one or more processors were found
+  on the class path. A future release of javac may disable annotation processing
+  unless at least one processor is specified by name (-processor), or a search
+  path is specified (--processor-path, --processor-module-path), or annotation
+  processing is enabled explicitly (-proc:only, -proc:full).
+  Use -Xlint:-options to suppress this message.
+  Use -proc:none to disable annotation processing..
+2026.05.05 13:05:39 INFO  Note: Annotation processing is enabled because one or more processors were found
+2026.05.05 13:05:40 INFO  compiling edutrack-backend-test (1 java source)
+2026.05.05 13:05:42 INFO  time: compiled edutrack-backend in 9.63s
+2026.05.05 13:05:46 WARN  Unexpected javac output: Note: Annotation processing is enabled because one or more processors were found
+  on the class path. A future release of javac may disable annotation processing
+  unless at least one processor is specified by name (-processor), or a search
+  path is specified (--processor-path, --processor-module-path), or annotation
+  processing is enabled explicitly (-proc:only, -proc:full).
+  Use -Xlint:-options to suppress this message.
+  Use -proc:none to disable annotation processing..
+2026.05.05 13:05:46 INFO  Note: Annotation processing is enabled because one or more processors were found
+2026.05.05 13:05:46 INFO  time: compiled edutrack-backend-test in 6.07s
+2026.05.05 13:08:26 INFO  compiling edutrack-backend (1 java source)
+2026.05.05 13:08:29 WARN  Unexpected javac output: Note: Annotation processing is enabled because one or more processors were found
+  on the class path. A future release of javac may disable annotation processing
+  unless at least one processor is specified by name (-processor), or a search
+  path is specified (--processor-path, --processor-module-path), or annotation
+  processing is enabled explicitly (-proc:only, -proc:full).
+  Use -Xlint:-options to suppress this message.
+  Use -proc:none to disable annotation processing..
+2026.05.05 13:08:29 INFO  Note: Annotation processing is enabled because one or more processors were found
+2026.05.05 13:08:29 INFO  time: compiled edutrack-backend in 2.91s
+2026.05.05 17:59:53 INFO  compiling edutrack-backend (1 java source)
+2026.05.05 17:59:56 WARN  Unexpected javac output: Note: Annotation processing is enabled because one or more processors were found
+  on the class path. A future release of javac may disable annotation processing
+  unless at least one processor is specified by name (-processor), or a search
+  path is specified (--processor-path, --processor-module-path), or annotation
+  processing is enabled explicitly (-proc:only, -proc:full).
+  Use -Xlint:-options to suppress this message.
+  Use -proc:none to disable annotation processing..
+2026.05.05 17:59:56 INFO  Note: Annotation processing is enabled because one or more processors were found
+2026.05.05 17:59:56 INFO  time: compiled edutrack-backend in 3.52s
+2026.05.05 18:03:41 INFO  compiling edutrack-backend (1 java source)
+2026.05.05 18:03:44 WARN  Unexpected javac output: Note: Annotation processing is enabled because one or more processors were found
+  on the class path. A future release of javac may disable annotation processing
+  unless at least one processor is specified by name (-processor), or a search
+  path is specified (--processor-path, --processor-module-path), or annotation
+  processing is enabled explicitly (-proc:only, -proc:full).
+  Use -Xlint:-options to suppress this message.
+  Use -proc:none to disable annotation processing..
+2026.05.05 18:03:44 INFO  Note: Annotation processing is enabled because one or more processors were found
+2026.05.05 18:03:44 INFO  time: compiled edutrack-backend in 3.17s
+2026.05.05 18:07:39 INFO  compiling edutrack-backend (1 java source)
+2026.05.05 18:07:42 WARN  Unexpected javac output: Note: Annotation processing is enabled because one or more processors were found
+  on the class path. A future release of javac may disable annotation processing
+  unless at least one processor is specified by name (-processor), or a search
+  path is specified (--processor-path, --processor-module-path), or annotation
+  processing is enabled explicitly (-proc:only, -proc:full).
+  Use -Xlint:-options to suppress this message.
+  Use -proc:none to disable annotation processing..
+2026.05.05 18:07:42 INFO  Note: Annotation processing is enabled because one or more processors were found
+2026.05.05 18:07:42 INFO  time: compiled edutrack-backend in 3.5s
+2026.05.05 18:17:13 INFO  compiling edutrack-backend (1 java source)
+2026.05.05 18:17:16 WARN  Unexpected javac output: Note: Annotation processing is enabled because one or more processors were found
+  on the class path. A future release of javac may disable annotation processing
+  unless at least one processor is specified by name (-processor), or a search
+  path is specified (--processor-path, --processor-module-path), or annotation
+  processing is enabled explicitly (-proc:only, -proc:full).
+  Use -Xlint:-options to suppress this message.
+  Use -proc:none to disable annotation processing..
+2026.05.05 18:17:16 INFO  Note: Annotation processing is enabled because one or more processors were found
+2026.05.05 18:17:16 INFO  time: compiled edutrack-backend in 3.06s
+2026.05.05 18:17:16 INFO  compiling edutrack-backend (2 java sources)
+2026.05.05 18:17:19 WARN  Unexpected javac output: Note: Annotation processing is enabled because one or more processors were found
+  on the class path. A future release of javac may disable annotation processing
+  unless at least one processor is specified by name (-processor), or a search
+  path is specified (--processor-path, --processor-module-path), or annotation
+  processing is enabled explicitly (-proc:only, -proc:full).
+  Use -Xlint:-options to suppress this message.
+  Use -proc:none to disable annotation processing..
+2026.05.05 18:17:19 INFO  Note: Annotation processing is enabled because one or more processors were found
+2026.05.05 18:17:19 INFO  time: compiled edutrack-backend in 2.53s
+2026.05.05 18:17:19 INFO  compiling edutrack-backend (3 java sources)
+2026.05.05 18:17:22 WARN  Unexpected javac output: Note: Annotation processing is enabled because one or more processors were found
+  on the class path. A future release of javac may disable annotation processing
+  unless at least one processor is specified by name (-processor), or a search
+  path is specified (--processor-path, --processor-module-path), or annotation
+  processing is enabled explicitly (-proc:only, -proc:full).
+  Use -Xlint:-options to suppress this message.
+  Use -proc:none to disable annotation processing..
+2026.05.05 18:17:22 INFO  Note: Annotation processing is enabled because one or more processors were found
+2026.05.05 18:17:22 INFO  time: compiled edutrack-backend in 3.15s
+2026.05.05 18:17:28 INFO  compiling edutrack-backend (1 java source)
+2026.05.05 18:17:30 WARN  Unexpected javac output: Note: Annotation processing is enabled because one or more processors were found
+  on the class path. A future release of javac may disable annotation processing
+  unless at least one processor is specified by name (-processor), or a search
+  path is specified (--processor-path, --processor-module-path), or annotation
+  processing is enabled explicitly (-proc:only, -proc:full).
+  Use -Xlint:-options to suppress this message.
+  Use -proc:none to disable annotation processing..
+2026.05.05 18:17:30 INFO  Note: Annotation processing is enabled because one or more processors were found
+2026.05.05 18:17:30 INFO  time: compiled edutrack-backend in 2.64s
+May 06, 2026 11:24:40 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1
+May 06, 2026 11:24:40 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 4
+May 06, 2026 11:24:40 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 11
+May 06, 2026 11:24:40 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5
+May 06, 2026 11:24:40 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 9
+May 06, 2026 11:24:40 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 13
+May 06, 2026 11:24:40 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 14
+May 06, 2026 11:24:41 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 16
+May 06, 2026 11:24:42 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 25
+May 06, 2026 11:26:05 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 125
+May 06, 2026 11:26:06 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 126
+May 06, 2026 11:26:06 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 128
+May 06, 2026 11:26:09 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 133
+2026.05.06 11:34:39 INFO  Shutting down server
+2026.05.06 11:34:39 INFO  Memory monitor stopped
+2026.05.06 11:34:39 INFO  shutting down Metals
+2026.05.06 11:34:40 INFO  Shut down connection with build server.
+2026.05.06 11:44:34 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main' for client Antigravity 1.107.0.
+2026.05.06 11:44:34 INFO  time: initialize in 0.22s
+2026.05.06 11:44:34 INFO  Memory monitor started
+2026.05.06 11:44:41 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.05.06 11:44:44 INFO  Attempting to connect to the build server...
+2026.05.06 11:44:44 INFO  Found a Bloop server running
+2026.05.06 11:44:47 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\.metals\bsp.trace.json or C:\Users\prana\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2026.05.06 11:44:47 INFO  time: Connected to build server in 3.08s
+2026.05.06 11:44:47 INFO  Connected to Build server: Bloop v2.0.19
+2026.05.06 11:44:49 INFO  time: Imported build in 1.36s
+2026.05.06 11:45:10 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.05.06 11:45:22 INFO  time: indexed workspace in 32s
+2026.05.06 11:45:44 INFO  Shutting down server
+2026.05.06 11:45:44 INFO  Memory monitor stopped
+2026.05.06 11:45:44 INFO  shutting down Metals
+2026.05.06 11:45:44 INFO  Shut down connection with build server.
+2026.05.06 11:45:44 INFO  Exiting server
+2026.05.06 11:48:21 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main' for client Antigravity 1.107.0.
+2026.05.06 11:48:21 INFO  time: initialize in 0.44s
+2026.05.06 11:48:21 INFO  Memory monitor started
+2026.05.06 11:48:27 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.05.06 11:48:35 INFO  Attempting to connect to the build server...
+2026.05.06 11:48:37 INFO  Found a Bloop server running
+2026.05.06 11:48:38 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:48:39 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\.metals\bsp.trace.json or C:\Users\prana\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2026.05.06 11:48:40 INFO  time: Connected to build server in 5.45s
+2026.05.06 11:48:40 INFO  Connected to Build server: Bloop v2.0.19
+2026.05.06 11:48:41 INFO  time: Imported build in 0.93s
+2026.05.06 11:49:03 INFO  Shutting down server
+2026.05.06 11:49:03 INFO  Memory monitor stopped
+2026.05.06 11:49:03 INFO  shutting down Metals
+2026.05.06 11:49:03 INFO  Shut down connection with build server.
+2026.05.06 11:49:07 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.05.06 11:49:09 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.05.06 11:52:40 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main' for client Antigravity 1.107.0.
+2026.05.06 11:52:40 INFO  Memory monitor started
+2026.05.06 11:52:48 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.05.06 11:52:51 INFO  Attempting to connect to the build server...
+2026.05.06 11:52:52 INFO  No running Bloop server found, starting one.
+2026.05.06 11:53:15 INFO  Starting compilation server
+2026.05.06 11:53:17 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:17 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:20 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:20 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:22 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:25 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:25 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+May 06, 2026 11:53:26 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 7
+2026.05.06 11:53:26 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:26 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:26 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+May 06, 2026 11:53:28 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 10
+May 06, 2026 11:53:28 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 15
+2026.05.06 11:53:28 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:28 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:28 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:29 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:28 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+May 06, 2026 11:53:29 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 20
+May 06, 2026 11:53:29 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 21
+May 06, 2026 11:53:29 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 23
+2026.05.06 11:53:28 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+May 06, 2026 11:53:29 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 25
+2026.05.06 11:53:28 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+May 06, 2026 11:53:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 22
+2026.05.06 11:53:30 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:30 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:31 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\.metals\bsp.trace.json or C:\Users\prana\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2026.05.06 11:53:32 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+May 06, 2026 11:53:34 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 29
+2026.05.06 11:53:34 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:34 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+May 06, 2026 11:53:35 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 30
+2026.05.06 11:53:35 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:35 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+May 06, 2026 11:53:35 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 31
+2026.05.06 11:53:35 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:35 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:35 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+May 06, 2026 11:53:36 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 35
+May 06, 2026 11:53:36 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 36
+2026.05.06 11:53:35 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+May 06, 2026 11:53:36 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 38
+2026.05.06 11:53:36 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+May 06, 2026 11:53:36 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 39
+2026.05.06 11:53:36 INFO  time: Connected to build server in 45s
+2026.05.06 11:53:36 INFO  Connected to Build server: Bloop v2.0.19
+May 06, 2026 11:53:36 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 40
+2026.05.06 11:53:36 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:36 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+May 06, 2026 11:53:37 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 43
+May 06, 2026 11:53:37 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 44
+2026.05.06 11:53:36 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:36 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:36 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:36 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:37 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+May 06, 2026 11:53:37 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 51
+2026.05.06 11:53:37 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:37 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:38 INFO  time: Imported build in 0.66s
+2026.05.06 11:53:37 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\main\java\com\edutrack\controller\AppControllers.java. Using fallback presentation compiler.
+2026.05.06 11:53:57 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.05.06 11:54:09 INFO  time: indexed workspace in 31s
+2026.05.06 11:54:17 INFO  time: code lens generation in 1.47s
+2026.05.06 11:54:17 INFO  time: code lens generation in 1.48s
+2026.05.06 11:54:17 INFO  time: code lens generation in 1.48s
+2026.05.06 11:54:17 INFO  time: code lens generation in 1.49s
+2026.05.06 11:54:17 INFO  time: code lens generation in 1.49s
+May 06, 2026 11:54:36 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 232
+May 06, 2026 12:03:10 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 346
+2026.05.19 16:54:31 INFO  Started: Metals version 1.6.7 in folders 'C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main' for client Antigravity 1.107.0.
+2026.05.19 16:54:31 INFO  Memory monitor started
+2026.05.19 16:54:37 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.05.19 16:54:37 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\test\java\com\edutrack\EduTrackApplicationTests.java. Using fallback presentation compiler.
+2026.05.19 16:54:39 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\test\java\com\edutrack\EduTrackApplicationTests.java. Using fallback presentation compiler.
+2026.05.19 16:54:39 INFO  Attempting to connect to the build server...
+2026.05.19 16:54:41 INFO  No running Bloop server found, starting one.
+2026.05.19 16:54:49 INFO  no build target found for C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\EduTrack-Backend\src\test\java\com\edutrack\EduTrackApplicationTests.java. Using fallback presentation compiler.
+2026.05.19 16:54:50 INFO  Starting compilation server
+2026.05.19 16:54:51 INFO  restarted 1 presentation compiler
+2026.05.19 16:54:55 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\prana\Downloads\vtu_interns-main\vtu_interns-main\.metals\bsp.trace.json or C:\Users\prana\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2026.05.19 16:54:58 INFO  time: Connected to build server in 17s
+2026.05.19 16:54:58 INFO  Connected to Build server: Bloop v2.0.19
+2026.05.19 16:54:58 INFO  time: Imported build in 0.42s
+2026.05.19 16:55:17 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.05.19 16:55:31 INFO  time: indexed workspace in 33s
+2026.05.19 16:55:34 INFO  compiling edutrack-backend (1 java source)
+2026.05.19 16:55:42 WARN  Unexpected javac output: Note: Annotation processing is enabled because one or more processors were found
+  on the class path. A future release of javac may disable annotation processing
+  unless at least one processor is specified by name (-processor), or a search
+  path is specified (--processor-path, --processor-module-path), or annotation
+  processing is enabled explicitly (-proc:only, -proc:full).
+  Use -Xlint:-options to suppress this message.
+  Use -proc:none to disable annotation processing..
+2026.05.19 16:55:42 INFO  Note: Annotation processing is enabled because one or more processors were found
+2026.05.19 16:55:44 INFO  time: compiled edutrack-backend in 9.75s
